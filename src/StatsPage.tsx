@@ -1,5 +1,6 @@
-import { useEffect, useMemo, useState } from 'react';
-import { Grid3x3, Hexagon, KeyRound, LayoutGrid, Puzzle, Shuffle, Square, Table2 } from 'lucide-react';
+import { useEffect, useMemo, useState, type ComponentType } from 'react';
+import { Combine, Grid3x3, Hexagon, KeyRound, LayoutGrid, Puzzle, Shuffle, Square, Table2, type LucideProps } from 'lucide-react';
+import LadderIcon from '@/LadderIcon';
 import {
   combineStats,
   fetchSyncedStats,
@@ -29,7 +30,8 @@ function Section({
   title,
   children,
 }: {
-  Icon: typeof Grid3x3;
+  /** lucide's, or one drawn on its grid (LadderIcon) */
+  Icon: ComponentType<LucideProps>;
   title: string;
   children: React.ReactNode;
 }) {
@@ -133,7 +135,14 @@ export default function StatsPage({
         0
       ) +
       stats.cryptogram.solved +
-      stats.cryptogram.revealed >
+      stats.cryptogram.revealed +
+      // Ladder and Bridge were left out of this sum, so someone who had played
+      // only those two was told nothing was recorded
+      stats.ladder.solved +
+      stats.ladder.revealed +
+      stats.bridge.found +
+      stats.bridge.boards +
+      stats.bridge.revealed >
     0;
 
   const totals = view !== 'history' && view !== 'boards';
@@ -145,8 +154,7 @@ export default function StatsPage({
     : syncState === 'synced' ? 'Lifetime totals, synced to your account.'
     : "Couldn't reach your account — showing this browser's totals.";
   // A glance down every game, beside the detail: how much of each you have
-  // played, so the long page below has a map. Ladder and Bridge are here
-  // although the page has no section for them yet: stats.ts records both.
+  // played, so the long page below has a map.
   const byGame: [string, number, string][] = [
     ['Guess the Word', stats.guess.played, 'played'],
     ['Hive', stats.hive.words, 'words'],
@@ -317,6 +325,29 @@ export default function StatsPage({
                       : '—'
                   }
                 />
+              </div>
+            </Section>
+
+            <Section Icon={LadderIcon} title="Word ladder">
+              {/* par is the ladder's own measure: solving it at all is one
+                  thing, in the fewest steps another (stats.ts) */}
+              <div className="grid grid-cols-4 gap-2">
+                <Stat label="Solved" value={stats.ladder.solved} />
+                <Stat label="In par" value={stats.ladder.inPar} />
+                <Stat label="Revealed" value={stats.ladder.revealed} />
+                <Stat label="Best time" value={time(stats.ladder.bestTimeMs)} />
+              </div>
+            </Section>
+
+            <Section Icon={Combine} title="Bridge">
+              {/* a board is five prompts, so it is counted two ways: the full
+                  boards, and every bridge found on any board (stats.ts) */}
+              <div className="grid grid-cols-4 gap-2">
+                <Stat label="Full boards" value={stats.bridge.boards} />
+                <Stat label="Bridges found" value={stats.bridge.found} />
+                <Stat label="Hints used" value={stats.bridge.hints} />
+                {/* timed on full boards only */}
+                <Stat label="Best full board" value={time(stats.bridge.bestTimeMs)} />
               </div>
             </Section>
           </div>

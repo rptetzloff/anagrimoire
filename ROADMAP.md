@@ -151,9 +151,12 @@ piece at a time rather than merged — the fork has diverged too far for that.
      card beside them; the boards tab takes the full width, two boards across.
      Every way in -- the bar's Boards, the Me menu, the home page's "All
      boards", a game's "Full board" -- goes to the page.
-     Not done, and visible beside that card: Ladder and Bridge are recorded
+     ~~Not done, and visible beside that card: Ladder and Bridge are recorded
      (`stats.ts`) and listed in By game, but have no section of their own, and
-     someone who has played only those two is told nothing is recorded yet.
+     someone who has played only those two is told nothing is recorded yet.~~
+     Fixed November 2026: a Word ladder section (solved, in par, revealed,
+     best time) and a Bridge section (full boards, bridges found, hints used,
+     best full board), and both count toward "anything played".
    - The rest, done: Settings, Account (and Sign in), Keys, About and Legal
      are pages too (`SettingsPage`, `AccountPage`, `KeysPage`, `AboutPage`,
      `LegalPage`; About and Legal lifted out of `App.tsx`), each with the

@@ -28,3 +28,32 @@ test('the tabs fit a small phone on one line', async ({ page }) => {
   await expect(tabs).toBeVisible();
   expect(await tabs.evaluate((el) => el.scrollWidth <= el.clientWidth && el.getBoundingClientRect().height < 60)).toBe(true);
 });
+
+test('Word Ladder and Bridge have their numbers, even when they are all you have played', async ({ page }) => {
+  // Both were recorded (stats.ts) and never shown, and the page counted only
+  // the other eight when deciding whether anything had been played -- so
+  // playing only these two got "Nothing recorded yet".
+  await page.addInitScript(() => {
+    localStorage.setItem('anagrimoire:stats:v1', JSON.stringify({
+      daily: {
+        ladder: { solved: 3, inPar: 2, revealed: 1, bestTimeMs: 42_000, totalTimeMs: 150_000 },
+        bridge: { boards: 2, found: 13, hints: 4, revealed: 1, bestTimeMs: 95_000, totalTimeMs: 200_000 },
+      },
+      practice: {},
+    }));
+  });
+  await page.goto('/stats/overall');
+  await expect(page.getByText(/Nothing recorded yet/)).toHaveCount(0);
+
+  const ladder = page.getByRole('region', { name: 'Word ladder' });
+  await expect(ladder).toContainText('3Solved');
+  await expect(ladder).toContainText('2In par');
+  await expect(ladder).toContainText('1Revealed');
+  await expect(ladder).toContainText('0:42Best time');
+
+  const bridge = page.getByRole('region', { name: 'Bridge' });
+  await expect(bridge).toContainText('2Full boards');
+  await expect(bridge).toContainText('13Bridges found');
+  await expect(bridge).toContainText('4Hints used');
+  await expect(bridge).toContainText('1:35Best full board');
+});
