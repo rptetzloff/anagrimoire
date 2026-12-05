@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-05",
+  "byDifficulty": {
+    "easy": {
+      "from": "head",
+      "to": "mind",
+      "par": 4
+    },
+    "hard": {
+      "from": "real",
+      "to": "very",
+      "par": 6
+    },
+    "extreme": {
+      "from": "bide",
+      "to": "stay",
+      "par": 7
+    }
+  },
+  "fetchedAt": "2026-12-05T17:10:49.813Z"
+}

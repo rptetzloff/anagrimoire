@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-05",
+  "byDifficulty": {
+    "easy": {
+      "prompts": [
+        {
+          "x": "take",
+          "y": "rule"
+        },
+        {
+          "x": "chair",
+          "y": "ally"
+        },
+        {
+          "x": "hand",
+          "y": "back"
+        },
+        {
+          "x": "doll",
+          "y": "boat"
+        },
+        {
+          "x": "mark",
+          "y": "pour"
+        }
+      ],
+      "answers": "WyJvdmVyIiwicGVyc29uIiwib3V0IiwiaG91c2UiLCJkb3duIl0=",
+      "hints": 3
+    },
+    "hard": {
+      "prompts": [
+        {
+          "x": "skin",
+          "y": "gear"
+        },
+        {
+          "x": "time",
+          "y": "cloth"
+        },
+        {
+          "x": "fear",
+          "y": "how"
+        },
+        {
+          "x": "hatch",
+          "y": "slash"
+        },
+        {
+          "x": "cause",
+          "y": "ward"
+        }
+      ],
+      "answers": "WyJoZWFkIiwidGFibGUiLCJzb21lIiwiYmFjayIsIndheSJd",
+      "hints": 1
+    },
+    "extreme": {
+      "prompts": [
+        {
+          "x": "stop",
+          "y": "house"
+        },
+        {
+          "x": "foot",
+          "y": "ladder"
+        },
+        {
+          "x": "mean",
+          "y": "zone"
+        },
+        {
+          "x": "hobby",
+          "y": "back"
+        },
+        {
+          "x": "handle",
+          "y": "rack"
+        }
+      ],
+      "answers": "WyJsaWdodCIsInN0ZXAiLCJ0aW1lIiwiaG9yc2UiLCJiYXIiXQ==",
+      "hints": 0
+    }
+  },
+  "fetchedAt": "2026-12-05T17:10:49.813Z"
+}

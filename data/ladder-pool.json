@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-05",
+  "byDifficulty": {
+    "easy": [
+      {
+        "from": "chips",
+        "to": "fries",
+        "par": 4
+      },
+      {
+        "from": "scan",
+        "to": "skim",
+        "par": 4
+      },
+      {
+        "from": "deal",
+        "to": "pile",
+        "par": 4
+      },
+      {
+        "from": "call",
+        "to": "name",
+        "par": 4
+      },
+      {
+        "from": "have",
+        "to": "lack",
+        "par": 4
+      },
+      {
+        "from": "dust",
+        "to": "junk",
+        "par": 3
+      },
+      {
+        "from": "good",
+        "to": "well",
+        "par": 4
+      },
+      {
+        "from": "door",
+        "to": "lock",
+        "par": 4
+      },
+      {
+        "from": "meat",
+        "to": "seed",
+        "par": 4
+      },
+      {
+        "from": "hold",
+        "to": "wave",
+        "par": 4
+      }
+    ],
+    "hard": [
+      {
+        "from": "horn",
+        "to": "tusk",
+        "par": 6
+      },
+      {
+        "from": "chow",
+        "to": "eats",
+        "par": 6
+      },
+      {
+        "from": "leaded",
+        "to": "spaced",
+        "par": 6
+      },
+      {
+        "from": "bill",
+        "to": "soak",
+        "par": 5
+      },
+      {
+        "from": "muck",
+        "to": "ooze",
+        "par": 6
+      },
+      {
+        "from": "bait",
+        "to": "lure",
+        "par": 6
+      },
+      {
+        "from": "acid",
+        "to": "sour",
+        "par": 6
+      },
+      {
+        "from": "jerk",
+        "to": "jolt",
+        "par": 6
+      },
+      {
+        "from": "bill",
+        "to": "hook",
+        "par": 5
+      },
+      {
+        "from": "scorn",
+        "to": "spurn",
+        "par": 5
+      }
+    ],
+    "extreme": [
+      {
+        "from": "bland",
+        "to": "suave",
+        "par": 7
+      },
+      {
+        "from": "goofy",
+        "to": "silly",
+        "par": 7
+      },
+      {
+        "from": "slash",
+        "to": "slice",
+        "par": 7
+      },
+      {
+        "from": "drag",
+        "to": "hale",
+        "par": 8
+      },
+      {
+        "from": "quiz",
+        "to": "test",
+        "par": 7
+      },
+      {
+        "from": "clump",
+        "to": "flock",
+        "par": 7
+      },
+      {
+        "from": "rocky",
+        "to": "rough",
+        "par": 7
+      },
+      {
+        "from": "soap",
+        "to": "wash",
+        "par": 7
+      },
+      {
+        "from": "new",
+        "to": "old",
+        "par": 8
+      },
+      {
+        "from": "poke",
+        "to": "stab",
+        "par": 8
+      }
+    ]
+  },
+  "fetchedAt": "2026-12-05T17:11:42.317Z"
+}

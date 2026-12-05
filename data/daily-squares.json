@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-05",
+  "byDifficulty": {
+    "easy": {
+      "size": 4,
+      "cells": [
+        "w",
+        null,
+        null,
+        "f",
+        null,
+        "p",
+        "a",
+        null,
+        null,
+        "e",
+        null,
+        null,
+        null,
+        "n",
+        "e",
+        "w"
+      ],
+      "answer": "eyJyb3dzIjpbIndvbGYiLCJvcGFsIiwicmVkbyIsImtuZXciXX0="
+    },
+    "hard": {
+      "size": 5,
+      "cells": [
+        null,
+        null,
+        null,
+        "r",
+        "s",
+        "m",
+        null,
+        null,
+        null,
+        "l",
+        "e",
+        "l",
+        null,
+        null,
+        "e",
+        null,
+        null,
+        "m",
+        "e",
+        null,
+        "r",
+        null,
+        null,
+        null,
+        null
+      ],
+      "answer": "eyJyb3dzIjpbInNwYXJzIiwibW9yYWwiLCJlbG9wZSIsImFpbWVkIiwicm9hZHMiXX0="
+    },
+    "extreme": {
+      "size": 5,
+      "cells": [
+        null,
+        "h",
+        null,
+        null,
+        "r",
+        "w",
+        null,
+        null,
+        null,
+        null,
+        "o",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "v",
+        null,
+        null,
+        null,
+        "p",
+        null,
+        "s",
+        "t",
+        null
+      ],
+      "answer": "eyJyb3dzIjpbInNoZWFyIiwid2VhdmUiLCJvYXNlcyIsIm92ZXJ0IiwicGVzdHMiXX0="
+    }
+  },
+  "fetchedAt": "2026-12-05T17:10:47.672Z"
+}

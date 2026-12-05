@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-05",
+  "byDifficulty": {
+    "easy": {
+      "clue": "Fabric store",
+      "cols": 6,
+      "board": [
+        "twlden",
+        "eedini",
+        "texeem",
+        "vetlns",
+        "vlisil",
+        "etlaks",
+        "fcecan",
+        "leeeit"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoidGV4dGlsZXMiLCJwYXRoIjpbMTIsMTMsMTQsMjAsMjYsMjEsMTYsMjNdfSwid29yZHMiOlt7InciOiJ0d2VlZCIsInBhdGgiOlswLDEsNiw3LDhdfSx7InciOiJsaW5lbiIsInBhdGgiOlsyLDksMTAsMTUsMjJdfSx7InciOiJkZW5pbSIsInBhdGgiOlszLDQsNSwxMSwxN119LHsidyI6InZlbHZldCIsInBhdGgiOlsxOCwxOSwyNSwyNCwzMCwzMV19LHsidyI6InNpbGsiLCJwYXRoIjpbMjcsMjgsMjksMzRdfSx7InciOiJsYWNlIiwicGF0aCI6WzMyLDMzLDM5LDQ1XX0seyJ3Ijoic2F0aW4iLCJwYXRoIjpbMzUsNDAsNDcsNDYsNDFdfSx7InciOiJmbGVlY2UiLCJwYXRoIjpbMzYsNDIsNDMsNDQsMzcsMzhdfV19"
+    },
+    "hard": {
+      "clue": "Pocket change",
+      "cols": 7,
+      "board": [
+        "wallepe",
+        "crbnits",
+        "ulricol",
+        "kflepke",
+        "droency",
+        "onolnqa",
+        "ladnsur",
+        "lgnyiht",
+        "raillre"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiY3VycmVuY3kiLCJwYXRoIjpbNywxNCw4LDE2LDI0LDMyLDMzLDM0XX0sIndvcmRzIjpbeyJ3Ijoid2FsbGV0IiwicGF0aCI6WzAsMSwyLDMsNCwxMl19LHsidyI6InBlc28iLCJwYXRoIjpbNSw2LDEzLDE5XX0seyJ3IjoiYmlsbGZvbGQiLCJwYXRoIjpbOSwxNywyMywxNSwyMiwzMCwzOCw0NF19LHsidyI6Im5pY2tlbCIsInBhdGgiOlsxMCwxMSwxOCwyNiwyNywyMF19LHsidyI6Imtyb25hIiwicGF0aCI6WzIxLDI5LDM3LDM2LDQzXX0seyJ3IjoicGVubnkiLCJwYXRoIjpbMjUsMzEsMzksNDUsNTJdfSx7InciOiJkb2xsYXIiLCJwYXRoIjpbMjgsMzUsNDIsNDksNTcsNTZdfSx7InciOiJxdWFydGVyIiwicGF0aCI6WzQwLDQ3LDQxLDQ4LDU1LDYyLDYxXX0seyJ3Ijoic2hpbGxpbmciLCJwYXRoIjpbNDYsNTQsNTMsNjAsNTksNTgsNTEsNTBdfV19"
+    },
+    "extreme": {
+      "clue": "Breakfast spread",
+      "cols": 8,
+      "board": [
+        "bcjuiwff",
+        "rrucelas",
+        "eonegaua",
+        "mpccrsge",
+        "eeeahtem",
+        "lerentia",
+        "bptaoaos",
+        "akalblmt",
+        "eganacfu",
+        "elcnonif"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYnJ1bmNodGltZSIsInBhdGgiOlswLDksMTAsMTgsMjcsMzYsMzcsNDYsMzksMzhdfSwid29yZHMiOlt7InciOiJjcmVwZSIsInBhdGgiOlsxLDgsMTYsMjUsMzNdfSx7InciOiJqdWljZSIsInBhdGgiOlsyLDMsNCwxMSwxOV19LHsidyI6IndhZmZsZSIsInBhdGgiOls1LDE0LDcsNiwxMywxMl19LHsidyI6InNhdXNhZ2UiLCJwYXRoIjpbMTUsMjMsMjIsMjksMjEsMzAsMzFdfSx7InciOiJvbWVsZXQiLCJwYXRoIjpbMTcsMjQsMzIsNDAsNDEsNTBdfSx7InciOiJncmFub2xhIiwicGF0aCI6WzIwLDI4LDM1LDQ0LDUyLDYxLDUzXX0seyJ3IjoiY2VyZWFsIiwicGF0aCI6WzI2LDM0LDQyLDQzLDUxLDU5XX0seyJ3IjoidG9hc3QiLCJwYXRoIjpbNDUsNTQsNDcsNTUsNjNdfSx7InciOiJiYWdlbCIsInBhdGgiOls0OCw1Niw2NSw3Miw3M119LHsidyI6InBhbmNha2UiLCJwYXRoIjpbNDksNTgsNjcsNzQsNjYsNTcsNjRdfSx7InciOiJiYWNvbiIsInBhdGgiOls2MCw2OCw2OSw3Niw3NV19LHsidyI6Im11ZmZpbiIsInBhdGgiOls2Miw3MSw3MCw3OSw3OCw3N119XX0="
+    }
+  },
+  "fetchedAt": "2026-12-05T17:10:47.672Z"
+}

@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-05",
+  "byDifficulty": {
+    "easy": {
+      "prompts": [
+        {
+          "x": "foot",
+          "y": "room"
+        },
+        {
+          "x": "pocket",
+          "y": "end"
+        },
+        {
+          "x": "door",
+          "y": "sister"
+        },
+        {
+          "x": "low",
+          "y": "size"
+        },
+        {
+          "x": "river",
+          "y": "pan"
+        }
+      ],
+      "answers": "WyJiYWxsIiwiYm9vayIsInN0ZXAiLCJkb3duIiwiYmVkIl0=",
+      "hints": 3
+    },
+    "hard": {
+      "prompts": [
+        {
+          "x": "sup",
+          "y": "wood"
+        },
+        {
+          "x": "tab",
+          "y": "down"
+        },
+        {
+          "x": "over",
+          "y": "shake"
+        },
+        {
+          "x": "sell",
+          "y": "placement"
+        },
+        {
+          "x": "watch",
+          "y": "power"
+        }
+      ],
+      "answers": "WyJwbHkiLCJsZXQiLCJoYW5kIiwib3V0IiwibWFuIl0=",
+      "hints": 1
+    },
+    "extreme": {
+      "prompts": [
+        {
+          "x": "team",
+          "y": "fare"
+        },
+        {
+          "x": "trouble",
+          "y": "where"
+        },
+        {
+          "x": "attend",
+          "y": "eater"
+        },
+        {
+          "x": "after",
+          "y": "style"
+        },
+        {
+          "x": "waste",
+          "y": "mark"
+        }
+      ],
+      "answers": "WyJ3b3JrIiwic29tZSIsImFudCIsImxpZmUiLCJsYW5kIl0=",
+      "hints": 0
+    }
+  },
+  "fetchedAt": "2026-12-05T17:10:47.672Z"
+}

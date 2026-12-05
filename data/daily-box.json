@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-05",
+  "byDifficulty": {
+    "easy": {
+      "sides": [
+        "aet",
+        "inr",
+        "dcy",
+        "woj"
+      ],
+      "par": 2
+    },
+    "hard": {
+      "sides": [
+        "eao",
+        "tmn",
+        "cwh",
+        "sid"
+      ],
+      "par": 2
+    },
+    "extreme": {
+      "sides": [
+        "bsy",
+        "ntl",
+        "eva",
+        "ixo"
+      ],
+      "par": 2
+    }
+  },
+  "fetchedAt": "2026-12-05T17:10:47.672Z"
+}

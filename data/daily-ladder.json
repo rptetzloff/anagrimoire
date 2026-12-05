@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-05",
+  "byDifficulty": {
+    "easy": {
+      "from": "cows",
+      "to": "herd",
+      "par": 4
+    },
+    "hard": {
+      "from": "lame",
+      "to": "weak",
+      "par": 6
+    },
+    "extreme": {
+      "from": "loins",
+      "to": "trunk",
+      "par": 8
+    }
+  },
+  "fetchedAt": "2026-12-05T17:10:47.672Z"
+}

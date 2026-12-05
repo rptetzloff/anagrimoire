@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-05",
+  "byDifficulty": {
+    "easy": {
+      "sides": [
+        "ciu",
+        "sma",
+        "oln",
+        "thg"
+      ],
+      "par": 2
+    },
+    "hard": {
+      "sides": [
+        "nuy",
+        "rpt",
+        "esi",
+        "odc"
+      ],
+      "par": 2
+    },
+    "extreme": {
+      "sides": [
+        "rdn",
+        "iel",
+        "otc",
+        "msa"
+      ],
+      "par": 2
+    }
+  },
+  "fetchedAt": "2026-12-05T17:10:49.813Z"
+}
