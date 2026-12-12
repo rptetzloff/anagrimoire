@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-11",
+  "byDifficulty": {
+    "easy": {
+      "prompts": [
+        {
+          "x": "meddle",
+          "y": "where"
+        },
+        {
+          "x": "flash",
+          "y": "yard"
+        },
+        {
+          "x": "horse",
+          "y": "hood"
+        },
+        {
+          "x": "skin",
+          "y": "room"
+        },
+        {
+          "x": "bloc",
+          "y": "pin"
+        }
+      ],
+      "answers": "WyJzb21lIiwiYmFjayIsIm1hbiIsImhlYWQiLCJraW5nIl0=",
+      "hints": 3
+    },
+    "hard": {
+      "prompts": [
+        {
+          "x": "blast",
+          "y": "end"
+        },
+        {
+          "x": "grave",
+          "y": "wall"
+        },
+        {
+          "x": "cook",
+          "y": "reach"
+        },
+        {
+          "x": "take",
+          "y": "land"
+        },
+        {
+          "x": "dam",
+          "y": "wide"
+        }
+      ],
+      "answers": "WyJvZmYiLCJzdG9uZSIsIm91dCIsIm92ZXIiLCJuYXRpb24iXQ==",
+      "hints": 1
+    },
+    "extreme": {
+      "prompts": [
+        {
+          "x": "wind",
+          "y": "line"
+        },
+        {
+          "x": "slow",
+          "y": "stream"
+        },
+        {
+          "x": "battle",
+          "y": "shape"
+        },
+        {
+          "x": "farm",
+          "y": "husband"
+        },
+        {
+          "x": "side",
+          "y": "son"
+        }
+      ],
+      "answers": "WyJwaXBlIiwiZG93biIsInNoaXAiLCJob3VzZSIsInN0ZXAiXQ==",
+      "hints": 0
+    }
+  },
+  "fetchedAt": "2026-12-12T01:28:55.688Z"
+}

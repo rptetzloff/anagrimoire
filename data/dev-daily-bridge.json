@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-11",
+  "byDifficulty": {
+    "easy": {
+      "prompts": [
+        {
+          "x": "show",
+          "y": "handle"
+        },
+        {
+          "x": "match",
+          "y": "let"
+        },
+        {
+          "x": "turn",
+          "y": "cry"
+        },
+        {
+          "x": "ear",
+          "y": "stick"
+        },
+        {
+          "x": "busy",
+          "y": "guard"
+        }
+      ],
+      "answers": "WyJtYW4iLCJib29rIiwib3V0IiwiZHJ1bSIsImJvZHkiXQ==",
+      "hints": 3
+    },
+    "hard": {
+      "prompts": [
+        {
+          "x": "fear",
+          "y": "time"
+        },
+        {
+          "x": "cross",
+          "y": "ship"
+        },
+        {
+          "x": "bed",
+          "y": "handler"
+        },
+        {
+          "x": "second",
+          "y": "shake"
+        },
+        {
+          "x": "will",
+          "y": "boat"
+        }
+      ],
+      "answers": "WyJzb21lIiwidG93biIsInBhbiIsImhhbmQiLCJwb3dlciJd",
+      "hints": 1
+    },
+    "extreme": {
+      "prompts": [
+        {
+          "x": "ten",
+          "y": "hill"
+        },
+        {
+          "x": "egg",
+          "y": "fish"
+        },
+        {
+          "x": "out",
+          "y": "robe"
+        },
+        {
+          "x": "cur",
+          "y": "room"
+        },
+        {
+          "x": "stop",
+          "y": "seer"
+        }
+      ],
+      "answers": "WyJhbnQiLCJzaGVsbCIsIndhcmQiLCJiZWQiLCJvdmVyIl0=",
+      "hints": 0
+    }
+  },
+  "fetchedAt": "2026-12-12T01:28:56.754Z"
+}

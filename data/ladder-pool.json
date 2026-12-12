@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-11",
+  "byDifficulty": {
+    "easy": [
+      {
+        "from": "scab",
+        "to": "skin",
+        "par": 4
+      },
+      {
+        "from": "firm",
+        "to": "hard",
+        "par": 3
+      },
+      {
+        "from": "nutty",
+        "to": "tasty",
+        "par": 3
+      },
+      {
+        "from": "hood",
+        "to": "punk",
+        "par": 4
+      },
+      {
+        "from": "form",
+        "to": "kind",
+        "par": 4
+      },
+      {
+        "from": "heap",
+        "to": "peck",
+        "par": 4
+      },
+      {
+        "from": "fate",
+        "to": "luck",
+        "par": 4
+      },
+      {
+        "from": "dull",
+        "to": "mute",
+        "par": 3
+      },
+      {
+        "from": "beak",
+        "to": "bird",
+        "par": 4
+      },
+      {
+        "from": "furled",
+        "to": "rolled",
+        "par": 4
+      }
+    ],
+    "hard": [
+      {
+        "from": "scant",
+        "to": "stint",
+        "par": 5
+      },
+      {
+        "from": "dope",
+        "to": "weed",
+        "par": 6
+      },
+      {
+        "from": "lean",
+        "to": "list",
+        "par": 5
+      },
+      {
+        "from": "flock",
+        "to": "spate",
+        "par": 6
+      },
+      {
+        "from": "gone",
+        "to": "past",
+        "par": 5
+      },
+      {
+        "from": "mass",
+        "to": "peck",
+        "par": 5
+      },
+      {
+        "from": "pelt",
+        "to": "skin",
+        "par": 6
+      },
+      {
+        "from": "real",
+        "to": "very",
+        "par": 6
+      },
+      {
+        "from": "loads",
+        "to": "slews",
+        "par": 6
+      },
+      {
+        "from": "fast",
+        "to": "slow",
+        "par": 6
+      }
+    ],
+    "extreme": [
+      {
+        "from": "rapid",
+        "to": "river",
+        "par": 7
+      },
+      {
+        "from": "ooze",
+        "to": "seep",
+        "par": 8
+      },
+      {
+        "from": "aged",
+        "to": "worn",
+        "par": 8
+      },
+      {
+        "from": "blamed",
+        "to": "damned",
+        "par": 8
+      },
+      {
+        "from": "beefy",
+        "to": "husky",
+        "par": 8
+      },
+      {
+        "from": "sleek",
+        "to": "slick",
+        "par": 8
+      },
+      {
+        "from": "keep",
+        "to": "lose",
+        "par": 7
+      },
+      {
+        "from": "fore",
+        "to": "prow",
+        "par": 7
+      },
+      {
+        "from": "hart",
+        "to": "stag",
+        "par": 7
+      },
+      {
+        "from": "boiled",
+        "to": "stewed",
+        "par": 8
+      }
+    ]
+  },
+  "fetchedAt": "2026-12-12T01:29:38.298Z"
+}

@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-11",
+  "byDifficulty": {
+    "easy": {
+      "clue": "Turn up the volume",
+      "cols": 6,
+      "board": [
+        "scortb",
+        "ouyuna",
+        "jlkblx",
+        "mureol",
+        "elkoao",
+        "tacrdp",
+        "jzgaee",
+        "azegra"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoianVrZWJveCIsInBhdGgiOlsxMiwxOSwxNCwyMSwxNSwyMiwxN119LCJ3b3JkcyI6W3sidyI6InNvdWwiLCJwYXRoIjpbMCw2LDcsMTNdfSx7InciOiJjb3VudHJ5IiwicGF0aCI6WzEsMiw5LDEwLDQsMyw4XX0seyJ3IjoiYmFsbGFkIiwicGF0aCI6WzUsMTEsMTYsMjMsMjgsMzRdfSx7InciOiJtZXRhbCIsInBhdGgiOlsxOCwyNCwzMCwzMSwyNV19LHsidyI6InJvY2siLCJwYXRoIjpbMjAsMjcsMzIsMjZdfSx7InciOiJvcGVyYSIsInBhdGgiOlsyOSwzNSw0MSw0Niw0N119LHsidyI6InJlZ2dhZSIsInBhdGgiOlszMyw0MCw0NSwzOCwzOSw0NF19LHsidyI6ImphenoiLCJwYXRoIjpbMzYsNDIsMzcsNDNdfV19"
+    },
+    "hard": {
+      "clue": "Trick or treat",
+      "cols": 7,
+      "board": [
+        "hcospen",
+        "aloteum",
+        "lbuwikp",
+        "oremncu",
+        "moskoal",
+        "stienrd",
+        "hcdltva",
+        "kaeeonm",
+        "unterip"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiaGFsbG93ZWVuIiwicGF0aCI6WzAsNywxNCw4LDksMTcsMTEsNSw2XX0sIndvcmRzIjpbeyJ3IjoiY29zdHVtZSIsInBhdGgiOlsxLDIsMywxMCwxNiwyNCwyM119LHsidyI6InB1bXBraW4iLCJwYXRoIjpbNCwxMiwxMywyMCwxOSwxOCwyNV19LHsidyI6ImJyb29tc3RpY2siLCJwYXRoIjpbMTUsMjIsMjEsMjksMjgsMzUsMzYsMzcsNDMsNDldfSx7InciOiJjYXVsZHJvbiIsInBhdGgiOlsyNiwzMywyNywzNCw0MSw0MCwzMiwzOV19LHsidyI6InNrZWxldG9uIiwicGF0aCI6WzMwLDMxLDM4LDQ1LDUyLDQ2LDUzLDU0XX0seyJ3IjoiaGF1bnRlZCIsInBhdGgiOls0Miw1MCw1Niw1Nyw1OCw1MSw0NF19LHsidyI6InZhbXBpcmUiLCJwYXRoIjpbNDcsNDgsNTUsNjIsNjEsNjAsNTldfV19"
+    },
+    "extreme": {
+      "clue": "Feel the burn",
+      "cols": 8,
+      "board": [
+        "bjocoipl",
+        "rgardbia",
+        "aegngart",
+        "pklitbse",
+        "uualered",
+        "phsswima",
+        "sqclleat",
+        "busrtupl",
+        "utaiuheu",
+        "rpeecngn"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYnJlYWthc3dlYXQiLCJwYXRoIjpbMCw4LDE3LDE2LDI1LDM0LDQzLDQ0LDUzLDU0LDU1XX0sIndvcmRzIjpbeyJ3Ijoiam9nZ2luZyIsInBhdGgiOlsxLDIsOSwxOCwyNywxOSwyMF19LHsidyI6ImNhcmRpbyIsInBhdGgiOlszLDEwLDExLDEyLDUsNF19LHsidyI6InBpbGF0ZXMiLCJwYXRoIjpbNiwxNCw3LDE1LDIzLDMxLDMwXX0seyJ3IjoiYmFyYmVsbCIsInBhdGgiOlsxMywyMSwyMiwyOSwzNiwzNSwyNl19LHsidyI6InB1c2h1cCIsInBhdGgiOlsyNCwzMyw0Miw0MSwzMiw0MF19LHsidyI6InRyZWFkbWlsbCIsInBhdGgiOlsyOCwzNywzOCw0NywzOSw0Niw0NSw1Miw1MV19LHsidyI6InNxdWF0IiwicGF0aCI6WzQ4LDQ5LDU3LDY2LDY1XX0seyJ3IjoiY3J1bmNoIiwicGF0aCI6WzUwLDU5LDY4LDc3LDc2LDY5XX0seyJ3IjoiYnVycGVlIiwicGF0aCI6WzU2LDY0LDcyLDczLDc0LDc1XX0seyJ3Ijoic2l0dXAiLCJwYXRoIjpbNTgsNjcsNjAsNjEsNjJdfSx7InciOiJsdW5nZSIsInBhdGgiOls2Myw3MSw3OSw3OCw3MF19XX0="
+    }
+  },
+  "fetchedAt": "2026-12-12T01:28:56.754Z"
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-11",
+  "byDifficulty": {
+    "easy": {
+      "from": "putter",
+      "to": "tinker",
+      "par": 4
+    },
+    "hard": {
+      "from": "pore",
+      "to": "skin",
+      "par": 6
+    },
+    "extreme": {
+      "from": "creep",
+      "to": "sneak",
+      "par": 7
+    }
+  },
+  "fetchedAt": "2026-12-12T01:28:55.688Z"
+}

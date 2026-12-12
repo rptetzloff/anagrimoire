@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-11",
+  "byDifficulty": {
+    "easy": {
+      "sides": [
+        "tor",
+        "cqd",
+        "ain",
+        "slu"
+      ],
+      "par": 2
+    },
+    "hard": {
+      "sides": [
+        "amn",
+        "vrt",
+        "eio",
+        "cpg"
+      ],
+      "par": 2
+    },
+    "extreme": {
+      "sides": [
+        "cis",
+        "oal",
+        "dmp",
+        "yun"
+      ],
+      "par": 2
+    }
+  },
+  "fetchedAt": "2026-12-12T01:28:55.688Z"
+}

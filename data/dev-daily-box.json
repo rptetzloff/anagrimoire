@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-11",
+  "byDifficulty": {
+    "easy": {
+      "sides": [
+        "rut",
+        "oqm",
+        "sad",
+        "new"
+      ],
+      "par": 2
+    },
+    "hard": {
+      "sides": [
+        "adp",
+        "sut",
+        "ife",
+        "nzr"
+      ],
+      "par": 2
+    },
+    "extreme": {
+      "sides": [
+        "hmt",
+        "sia",
+        "pyo",
+        "cer"
+      ],
+      "par": 2
+    }
+  },
+  "fetchedAt": "2026-12-12T01:28:56.754Z"
+}

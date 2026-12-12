@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-11",
+  "byDifficulty": {
+    "easy": {
+      "from": "track",
+      "to": "trail",
+      "par": 3
+    },
+    "hard": {
+      "from": "mint",
+      "to": "slew",
+      "par": 6
+    },
+    "extreme": {
+      "from": "hump",
+      "to": "neck",
+      "par": 7
+    }
+  },
+  "fetchedAt": "2026-12-12T01:28:56.754Z"
+}
