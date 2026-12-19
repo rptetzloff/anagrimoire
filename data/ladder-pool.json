@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-19",
+  "byDifficulty": {
+    "easy": [
+      {
+        "from": "door",
+        "to": "lock",
+        "par": 4
+      },
+      {
+        "from": "quiver",
+        "to": "shiver",
+        "par": 4
+      },
+      {
+        "from": "cart",
+        "to": "haul",
+        "par": 4
+      },
+      {
+        "from": "tub",
+        "to": "vat",
+        "par": 4
+      },
+      {
+        "from": "jade",
+        "to": "tire",
+        "par": 4
+      },
+      {
+        "from": "halt",
+        "to": "lame",
+        "par": 4
+      },
+      {
+        "from": "pate",
+        "to": "poll",
+        "par": 3
+      },
+      {
+        "from": "many",
+        "to": "some",
+        "par": 4
+      },
+      {
+        "from": "cling",
+        "to": "stick",
+        "par": 4
+      },
+      {
+        "from": "blot",
+        "to": "slur",
+        "par": 4
+      }
+    ],
+    "hard": [
+      {
+        "from": "lope",
+        "to": "trot",
+        "par": 5
+      },
+      {
+        "from": "cage",
+        "to": "coop",
+        "par": 5
+      },
+      {
+        "from": "puny",
+        "to": "weak",
+        "par": 5
+      },
+      {
+        "from": "darn",
+        "to": "hoot",
+        "par": 5
+      },
+      {
+        "from": "easy",
+        "to": "soft",
+        "par": 5
+      },
+      {
+        "from": "calf",
+        "to": "cows",
+        "par": 6
+      },
+      {
+        "from": "cave",
+        "to": "roof",
+        "par": 6
+      },
+      {
+        "from": "loaf",
+        "to": "loll",
+        "par": 5
+      },
+      {
+        "from": "barb",
+        "to": "gibe",
+        "par": 6
+      },
+      {
+        "from": "dove",
+        "to": "hawk",
+        "par": 5
+      }
+    ],
+    "extreme": [
+      {
+        "from": "gawk",
+        "to": "lump",
+        "par": 7
+      },
+      {
+        "from": "joined",
+        "to": "linked",
+        "par": 7
+      },
+      {
+        "from": "chow",
+        "to": "grub",
+        "par": 7
+      },
+      {
+        "from": "pang",
+        "to": "stab",
+        "par": 7
+      },
+      {
+        "from": "star",
+        "to": "whiz",
+        "par": 7
+      },
+      {
+        "from": "grip",
+        "to": "stem",
+        "par": 8
+      },
+      {
+        "from": "mate",
+        "to": "twin",
+        "par": 8
+      },
+      {
+        "from": "easy",
+        "to": "slow",
+        "par": 7
+      },
+      {
+        "from": "goofy",
+        "to": "silly",
+        "par": 7
+      },
+      {
+        "from": "bead",
+        "to": "drop",
+        "par": 7
+      }
+    ]
+  },
+  "fetchedAt": "2026-12-19T14:07:48.797Z"
+}

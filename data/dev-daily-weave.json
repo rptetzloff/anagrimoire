@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-19",
+  "byDifficulty": {
+    "easy": {
+      "clue": "Grassland giants",
+      "cols": 6,
+      "board": [
+        "hgazrw",
+        "ayleha",
+        "neleri",
+        "elhtna",
+        "heogno",
+        "pantti",
+        "snfpre",
+        "oaeaol"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoib25zYWZhcmkiLCJwYXRoIjpbNDIsMzcsMzYsNDMsMzgsNDUsNDAsMzVdfSwid29yZHMiOlt7InciOiJoeWVuYSIsInBhdGgiOlswLDcsMTMsMTIsNl19LHsidyI6ImdhemVsbGUiLCJwYXRoIjpbMSwyLDMsOSwxNCw4LDE1XX0seyJ3Ijoicmhpbm8iLCJwYXRoIjpbNCwxMCwxNywyMiwyOV19LHsidyI6IndhcnRob2ciLCJwYXRoIjpbNSwxMSwxNiwyMSwyMCwyNiwyN119LHsidyI6ImVsZXBoYW50IiwicGF0aCI6WzE4LDE5LDI1LDMwLDI0LDMxLDMyLDMzXX0seyJ3IjoiYW50ZWxvcGUiLCJwYXRoIjpbMjMsMjgsMzQsNDEsNDcsNDYsMzksNDRdfV19"
+    },
+    "hard": {
+      "clue": "Getting around town",
+      "cols": 7,
+      "board": [
+        "trorhab",
+        "slksiiw",
+        "uwlcsct",
+        "beacycr",
+        "tytyola",
+        "mrroeie",
+        "aastrrn",
+        "wnopoft",
+        "agnyrre"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoidHJhbnNwb3J0IiwicGF0aCI6WzI4LDM2LDQyLDUwLDQ0LDUyLDUzLDQ3LDU1XX0sIndvcmRzIjpbeyJ3IjoidHJvbGxleSIsInBhdGgiOlswLDEsMiw4LDE2LDIyLDI5XX0seyJ3Ijoicmlja3NoYXciLCJwYXRoIjpbMywxMSwxNyw5LDEwLDQsNSwxM119LHsidyI6ImJpY3ljbGUiLCJwYXRoIjpbNiwxMiwxOSwyNSwyNiwzMyw0MV19LHsidyI6InN1YndheSIsInBhdGgiOls3LDE0LDIxLDE1LDIzLDMxXX0seyJ3Ijoic2Nvb3RlciIsInBhdGgiOlsxOCwyNCwzMiwzOCw0NSwzOSw0Nl19LHsidyI6InRyYWluIiwicGF0aCI6WzIwLDI3LDM0LDQwLDQ4XX0seyJ3IjoidHJhbSIsInBhdGgiOlszMCwzNyw0MywzNV19LHsidyI6IndhZ29uIiwicGF0aCI6WzQ5LDU2LDU3LDUxLDU4XX0seyJ3IjoiZmVycnkiLCJwYXRoIjpbNTQsNjIsNjEsNjAsNTldfV19"
+    },
+    "extreme": {
+      "clue": "In bloom",
+      "cols": 8,
+      "board": [
+        "ppnsmtul",
+        "foayarci",
+        "lpploipr",
+        "iooydgoc",
+        "rswrdhua",
+        "ziceasli",
+        "ilhiraed",
+        "anidsbep",
+        "nillster",
+        "caotuyno"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZmxvd2VyYmVkIiwicGF0aCI6WzgsMTYsMjUsMzQsNDMsNTIsNjEsNTQsNTVdfSwid29yZHMiOlt7InciOiJwb3BweSIsInBhdGgiOlswLDksMTcsMTgsMjddfSx7InciOiJwYW5zeSIsInBhdGgiOlsxLDEwLDIsMywxMV19LHsidyI6Im1hcmlnb2xkIiwicGF0aCI6WzQsMTIsMTMsMjEsMjksMjAsMTksMjhdfSx7InciOiJ0dWxpcCIsInBhdGgiOls1LDYsNywxNSwyMl19LHsidyI6ImNyb2N1cyIsInBhdGgiOlsxNCwyMywzMCwzMSwzOCw0NV19LHsidyI6ImlyaXMiLCJwYXRoIjpbMjQsMzIsNDEsMzNdfSx7InciOiJvcmNoaWQiLCJwYXRoIjpbMjYsMzUsNDIsNTAsNTEsNTldfSx7InciOiJkYWhsaWEiLCJwYXRoIjpbMzYsNDQsMzcsNDYsNDcsMzldfSx7InciOiJ6aW5uaWEiLCJwYXRoIjpbNDAsNDgsNTcsNjQsNjUsNTZdfSx7InciOiJsaWxhYyIsInBhdGgiOls0OSw1OCw2Niw3Myw3Ml19LHsidyI6ImFzdGVyIiwicGF0aCI6WzUzLDYwLDY5LDYyLDcxXX0seyJ3IjoicGVvbnkiLCJwYXRoIjpbNjMsNzAsNzksNzgsNzddfSx7InciOiJsb3R1cyIsInBhdGgiOls2Nyw3NCw3NSw3Niw2OF19XX0="
+    }
+  },
+  "fetchedAt": "2026-12-19T14:07:13.861Z"
+}

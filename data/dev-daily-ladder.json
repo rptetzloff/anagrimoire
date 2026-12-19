@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-19",
+  "byDifficulty": {
+    "easy": {
+      "from": "bubble",
+      "to": "gurgle",
+      "par": 3
+    },
+    "hard": {
+      "from": "dent",
+      "to": "nick",
+      "par": 5
+    },
+    "extreme": {
+      "from": "body",
+      "to": "neck",
+      "par": 7
+    }
+  },
+  "fetchedAt": "2026-12-19T14:07:13.861Z"
+}

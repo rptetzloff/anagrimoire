@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-19",
+  "byDifficulty": {
+    "easy": {
+      "prompts": [
+        {
+          "x": "black",
+          "y": "let"
+        },
+        {
+          "x": "team",
+          "y": "station"
+        },
+        {
+          "x": "short",
+          "y": "throat"
+        },
+        {
+          "x": "come",
+          "y": "drop"
+        },
+        {
+          "x": "shoe",
+          "y": "rate"
+        }
+      ],
+      "answers": "WyJvdXQiLCJ3b3JrIiwiY3V0IiwiYmFjayIsImxhY2UiXQ==",
+      "hints": 3
+    },
+    "hard": {
+      "prompts": [
+        {
+          "x": "week",
+          "y": "anger"
+        },
+        {
+          "x": "sun",
+          "y": "stream"
+        },
+        {
+          "x": "hold",
+          "y": "shadow"
+        },
+        {
+          "x": "defend",
+          "y": "acid"
+        },
+        {
+          "x": "country",
+          "y": "walk"
+        }
+      ],
+      "answers": "WyJlbmQiLCJkb3duIiwib3ZlciIsImFudCIsInNpZGUiXQ==",
+      "hints": 1
+    },
+    "extreme": {
+      "prompts": [
+        {
+          "x": "farm",
+          "y": "boat"
+        },
+        {
+          "x": "scare",
+          "y": "bar"
+        },
+        {
+          "x": "black",
+          "y": "master"
+        },
+        {
+          "x": "finger",
+          "y": "out"
+        },
+        {
+          "x": "cup",
+          "y": "room"
+        }
+      ],
+      "answers": "WyJob3VzZSIsImNyb3ciLCJoZWFkIiwicHJpbnQiLCJib2FyZCJd",
+      "hints": 0
+    }
+  },
+  "fetchedAt": "2026-12-19T14:07:13.861Z"
+}

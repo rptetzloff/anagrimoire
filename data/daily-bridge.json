@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-19",
+  "byDifficulty": {
+    "easy": {
+      "prompts": [
+        {
+          "x": "turn",
+          "y": "hear"
+        },
+        {
+          "x": "stand",
+          "y": "burst"
+        },
+        {
+          "x": "run",
+          "y": "right"
+        },
+        {
+          "x": "hand",
+          "y": "shelf"
+        },
+        {
+          "x": "egg",
+          "y": "ache"
+        }
+      ],
+      "answers": "WyJvdmVyIiwib3V0IiwiZG93biIsImJvb2siLCJoZWFkIl0=",
+      "hints": 3
+    },
+    "hard": {
+      "prompts": [
+        {
+          "x": "light",
+          "y": "break"
+        },
+        {
+          "x": "turn",
+          "y": "spoonful"
+        },
+        {
+          "x": "swim",
+          "y": "ability"
+        },
+        {
+          "x": "fore",
+          "y": "slaughter"
+        },
+        {
+          "x": "cotton",
+          "y": "land"
+        }
+      ],
+      "answers": "WyJob3VzZSIsInRhYmxlIiwic3VpdCIsIm1hbiIsIndvb2QiXQ==",
+      "hints": 1
+    },
+    "extreme": {
+      "prompts": [
+        {
+          "x": "bull",
+          "y": "house"
+        },
+        {
+          "x": "bare",
+          "y": "hold"
+        },
+        {
+          "x": "foot",
+          "y": "bench"
+        },
+        {
+          "x": "play",
+          "y": "beat"
+        },
+        {
+          "x": "priest",
+          "y": "wink"
+        }
+      ],
+      "answers": "WyJkb2ciLCJmb290Iiwid29yayIsIm9mZiIsImhvb2QiXQ==",
+      "hints": 0
+    }
+  },
+  "fetchedAt": "2026-12-19T14:07:12.041Z"
+}
