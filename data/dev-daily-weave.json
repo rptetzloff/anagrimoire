@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-25",
+  "byDifficulty": {
+    "easy": {
+      "clue": "Kitchen drawer",
+      "cols": 6,
+      "board": [
+        "pserwh",
+        "pelksi",
+        "uaeank",
+        "tgtuli",
+        "renilf",
+        "armses",
+        "etsase",
+        "eveihr"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoidXRlbnNpbHMiLCJwYXRoIjpbMTIsMTgsMjUsMjYsMzMsMjcsMjgsMzVdfSwid29yZHMiOlt7InciOiJwZWVsZXIiLCJwYXRoIjpbMCw3LDE0LDgsMiwzXX0seyJ3Ijoic3BhdHVsYSIsInBhdGgiOlsxLDYsMTMsMjAsMjEsMjIsMTVdfSx7InciOiJ3aGlzayIsInBhdGgiOls0LDUsMTEsMTAsMTddfSx7InciOiJrbmlmZSIsInBhdGgiOls5LDE2LDIzLDI5LDM0XX0seyJ3IjoiZ3JhdGVyIiwicGF0aCI6WzE5LDI0LDMwLDM3LDM2LDMxXX0seyJ3IjoibWFzaGVyIiwicGF0aCI6WzMyLDM5LDQwLDQ2LDQxLDQ3XX0seyJ3Ijoic2lldmUiLCJwYXRoIjpbMzgsNDUsNDQsNDMsNDJdfV19"
+    },
+    "hard": {
+      "clue": "May I have this dance",
+      "cols": 7,
+      "board": [
+        "wlljoom",
+        "aatrisi",
+        "blpzvwn",
+        "tbokegc",
+        "wolamon",
+        "litamdg",
+        "easboia",
+        "nrtssls",
+        "ogoaaoc"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYmFsbHJvb20iLCJwYXRoIjpbMTQsNywxLDIsMTAsNCw1LDZdfSwid29yZHMiOlt7InciOiJ3YWx0eiIsInBhdGgiOlswLDgsMTUsOSwxN119LHsidyI6ImppdmUiLCJwYXRoIjpbMywxMSwxOCwyNV19LHsidyI6InN3aW5nIiwicGF0aCI6WzEyLDE5LDEzLDIwLDI2XX0seyJ3IjoicG9sa2EiLCJwYXRoIjpbMTYsMjMsMzAsMjQsMzFdfSx7InciOiJ0d2lzdCIsInBhdGgiOlsyMSwyOCwzNiw0NCw1MV19LHsidyI6ImJvbGVybyIsInBhdGgiOlsyMiwyOSwzNSw0Miw1MCw1Nl19LHsidyI6ImNvbmdhIiwicGF0aCI6WzI3LDMzLDM0LDQxLDQ4XX0seyJ3IjoibWFtYm8iLCJwYXRoIjpbMzIsMzgsMzksNDUsNDZdfSx7InciOiJ0YW5nbyIsInBhdGgiOlszNyw0Myw0OSw1Nyw1OF19LHsidyI6ImRpc2NvIiwicGF0aCI6WzQwLDQ3LDU1LDYyLDYxXX0seyJ3Ijoic2Fsc2EiLCJwYXRoIjpbNTIsNjAsNTQsNTMsNTldfV19"
+    },
+    "extreme": {
+      "clue": "Out on the water",
+      "cols": 8,
+      "board": [
+        "tkarfkgo",
+        "guayaeon",
+        "bptfbrld",
+        "otugaary",
+        "yanerslo",
+        "wathttop",
+        "aecskrft",
+        "dtriraac",
+        "inrcfwae",
+        "ghyelfno"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoid2F0ZXJjcmFmdCIsInBhdGgiOls0MCw0OCw1Nyw0OSw1OCw2Nyw2MCw2MSw1NCw1NV19LCJ3b3JkcyI6W3sidyI6InR1Z2JvYXQiLCJwYXRoIjpbMCw5LDgsMTYsMjQsMzMsMjVdfSx7InciOiJrYXlhayIsInBhdGgiOlsxLDIsMTEsMTIsNV19LHsidyI6InJhZnQiLCJwYXRoIjpbMywxMCwxOSwxOF19LHsidyI6ImZlcnJ5IiwicGF0aCI6WzQsMTMsMjEsMzAsMzFdfSx7InciOiJnb25kb2xhIiwicGF0aCI6WzYsNywxNSwyMywxNCwyMiwyOV19LHsidyI6InB1bnQiLCJwYXRoIjpbMTcsMjYsMzQsNDJdfSx7InciOiJiYXJnZSIsInBhdGgiOlsyMCwyOCwzNiwyNywzNV19LHsidyI6InlhY2h0IiwicGF0aCI6WzMyLDQxLDUwLDQzLDQ0XX0seyJ3Ijoic2xvb3AiLCJwYXRoIjpbMzcsMzgsMzksNDYsNDddfSx7InciOiJ0cmF3bGVyIiwicGF0aCI6WzQ1LDUzLDYyLDY5LDc2LDc1LDY2XX0seyJ3Ijoic2tpZmYiLCJwYXRoIjpbNTEsNTIsNTksNjgsNzddfSx7InciOiJkaW5naHkiLCJwYXRoIjpbNTYsNjQsNjUsNzIsNzMsNzRdfSx7InciOiJjYW5vZSIsInBhdGgiOls2Myw3MCw3OCw3OSw3MV19XX0="
+    }
+  },
+  "fetchedAt": "2026-12-25T15:42:23.601Z"
+}

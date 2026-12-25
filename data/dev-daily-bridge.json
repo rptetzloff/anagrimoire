@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-25",
+  "byDifficulty": {
+    "easy": {
+      "prompts": [
+        {
+          "x": "tape",
+          "y": "hole"
+        },
+        {
+          "x": "needle",
+          "y": "station"
+        },
+        {
+          "x": "man",
+          "y": "bar"
+        },
+        {
+          "x": "base",
+          "y": "room"
+        },
+        {
+          "x": "change",
+          "y": "estimate"
+        }
+      ],
+      "answers": "WyJ3b3JtIiwid29yayIsImhhbmRsZSIsImJhbGwiLCJvdmVyIl0=",
+      "hints": 3
+    },
+    "hard": {
+      "prompts": [
+        {
+          "x": "hand",
+          "y": "ward"
+        },
+        {
+          "x": "sand",
+          "y": "hunt"
+        },
+        {
+          "x": "figure",
+          "y": "wind"
+        },
+        {
+          "x": "war",
+          "y": "scale"
+        },
+        {
+          "x": "part",
+          "y": "ward"
+        }
+      ],
+      "answers": "WyJvdXQiLCJtYW4iLCJoZWFkIiwidGltZSIsIndheSJd",
+      "hints": 1
+    },
+    "extreme": {
+      "prompts": [
+        {
+          "x": "king",
+          "y": "cushion"
+        },
+        {
+          "x": "star",
+          "y": "walk"
+        },
+        {
+          "x": "brim",
+          "y": "wall"
+        },
+        {
+          "x": "horse",
+          "y": "string"
+        },
+        {
+          "x": "death",
+          "y": "bug"
+        }
+      ],
+      "answers": "WyJwaW4iLCJib2FyZCIsInN0b25lIiwic2hvZSIsImJlZCJd",
+      "hints": 0
+    }
+  },
+  "fetchedAt": "2026-12-25T15:42:23.601Z"
+}

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-25",
+  "byDifficulty": {
+    "easy": {
+      "sides": [
+        "orz",
+        "edt",
+        "aip",
+        "suc"
+      ],
+      "par": 2
+    },
+    "hard": {
+      "sides": [
+        "wnh",
+        "sol",
+        "kdt",
+        "eai"
+      ],
+      "par": 2
+    },
+    "extreme": {
+      "sides": [
+        "zdb",
+        "eap",
+        "ioy",
+        "lmr"
+      ],
+      "par": 2
+    }
+  },
+  "fetchedAt": "2026-12-25T15:42:21.774Z"
+}

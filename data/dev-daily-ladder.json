@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-25",
+  "byDifficulty": {
+    "easy": {
+      "from": "dour",
+      "to": "glum",
+      "par": 4
+    },
+    "hard": {
+      "from": "bend",
+      "to": "curl",
+      "par": 5
+    },
+    "extreme": {
+      "from": "perch",
+      "to": "roost",
+      "par": 8
+    }
+  },
+  "fetchedAt": "2026-12-25T15:42:23.601Z"
+}

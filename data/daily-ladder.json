@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-25",
+  "byDifficulty": {
+    "easy": {
+      "from": "rice",
+      "to": "sake",
+      "par": 3
+    },
+    "hard": {
+      "from": "bony",
+      "to": "lean",
+      "par": 5
+    },
+    "extreme": {
+      "from": "ooze",
+      "to": "seep",
+      "par": 8
+    }
+  },
+  "fetchedAt": "2026-12-25T15:42:21.774Z"
+}

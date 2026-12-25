@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-25",
+  "byDifficulty": {
+    "easy": {
+      "sides": [
+        "emi",
+        "oha",
+        "tsd",
+        "cru"
+      ],
+      "par": 2
+    },
+    "hard": {
+      "sides": [
+        "rbn",
+        "ste",
+        "cvo",
+        "iua"
+      ],
+      "par": 2
+    },
+    "extreme": {
+      "sides": [
+        "pgi",
+        "ehl",
+        "ano",
+        "ryw"
+      ],
+      "par": 2
+    }
+  },
+  "fetchedAt": "2026-12-25T15:42:23.601Z"
+}

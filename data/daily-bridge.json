@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-25",
+  "byDifficulty": {
+    "easy": {
+      "prompts": [
+        {
+          "x": "sell",
+          "y": "bid"
+        },
+        {
+          "x": "push",
+          "y": "look"
+        },
+        {
+          "x": "long",
+          "y": "table"
+        },
+        {
+          "x": "kick",
+          "y": "slash"
+        },
+        {
+          "x": "watch",
+          "y": "date"
+        }
+      ],
+      "answers": "WyJvdXQiLCJvdmVyIiwidGltZSIsImJhY2siLCJtYW4iXQ==",
+      "hints": 3
+    },
+    "hard": {
+      "prompts": [
+        {
+          "x": "cur",
+          "y": "pipe"
+        },
+        {
+          "x": "sure",
+          "y": "wall"
+        },
+        {
+          "x": "block",
+          "y": "ache"
+        },
+        {
+          "x": "down",
+          "y": "robe"
+        },
+        {
+          "x": "flag",
+          "y": "wreck"
+        }
+      ],
+      "answers": "WyJ0YWlsIiwiZmlyZSIsImhlYWQiLCJ3YXJkIiwic2hpcCJd",
+      "hints": 1
+    },
+    "extreme": {
+      "prompts": [
+        {
+          "x": "count",
+          "y": "stream"
+        },
+        {
+          "x": "art",
+          "y": "load"
+        },
+        {
+          "x": "sweet",
+          "y": "burn"
+        },
+        {
+          "x": "text",
+          "y": "end"
+        },
+        {
+          "x": "free",
+          "y": "bag"
+        }
+      ],
+      "answers": "WyJkb3duIiwid29yayIsImhlYXJ0IiwiYm9vayIsImhhbmQiXQ==",
+      "hints": 0
+    }
+  },
+  "fetchedAt": "2026-12-25T15:42:21.774Z"
+}

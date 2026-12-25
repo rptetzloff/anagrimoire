@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-25",
+  "byDifficulty": {
+    "easy": {
+      "words": {
+        "3": "cm9k",
+        "4": "c2xhcA==",
+        "5": "cnVzdHk=",
+        "6": "bGVlcmVk",
+        "7": "b3V0ZG9lcw==",
+        "8": "bGF1cmVhdGU=",
+        "9": "bGlmZWd1YXJk",
+        "10": "Z3JhdGlmeWluZw==",
+        "11": "cmVsdWN0YW50bHk=",
+        "12": "b3ZlcnBvd2VyaW5n"
+      }
+    },
+    "hard": {
+      "words": {
+        "3": "dHJ5",
+        "4": "aGFrZQ==",
+        "5": "aG9vY2g=",
+        "6": "cGh5c2lv",
+        "7": "ZWZmYWNlZA==",
+        "8": "YnVsbHJpbmc=",
+        "9": "cmV0ZWxsaW5n",
+        "10": "cmVmaW5hbmNlZA==",
+        "11": "bGV1Y290b21pZXM=",
+        "12": "dW5jYXRhbG9ndWVk"
+      }
+    },
+    "extreme": {
+      "words": {
+        "3": "aGFw",
+        "4": "Z2hhdA==",
+        "5": "aG9ra3U=",
+        "6": "cGVsb3Rh",
+        "7": "YWx5c3N1bQ==",
+        "8": "cXVlbmVsbGU=",
+        "9": "dmFyaXNjaXRl",
+        "10": "cmVleGNoYW5nZQ==",
+        "11": "c2hlYXRmaXNoZXM=",
+        "12": "ZGlzaW5nZW51aXR5"
+      }
+    }
+  },
+  "fetchedAt": "2026-12-25T15:42:23.601Z"
+}

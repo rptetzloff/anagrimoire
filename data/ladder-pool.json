@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-25",
+  "byDifficulty": {
+    "easy": [
+      {
+        "from": "firm",
+        "to": "hard",
+        "par": 3
+      },
+      {
+        "from": "hog",
+        "to": "pig",
+        "par": 3
+      },
+      {
+        "from": "mass",
+        "to": "mint",
+        "par": 3
+      },
+      {
+        "from": "hard",
+        "to": "tall",
+        "par": 4
+      },
+      {
+        "from": "brag",
+        "to": "tout",
+        "par": 4
+      },
+      {
+        "from": "hood",
+        "to": "punk",
+        "par": 4
+      },
+      {
+        "from": "bend",
+        "to": "flex",
+        "par": 4
+      },
+      {
+        "from": "box",
+        "to": "lid",
+        "par": 4
+      },
+      {
+        "from": "chips",
+        "to": "fries",
+        "par": 4
+      },
+      {
+        "from": "dodge",
+        "to": "hedge",
+        "par": 3
+      }
+    ],
+    "hard": [
+      {
+        "from": "more",
+        "to": "much",
+        "par": 5
+      },
+      {
+        "from": "bill",
+        "to": "soak",
+        "par": 5
+      },
+      {
+        "from": "fret",
+        "to": "stew",
+        "par": 5
+      },
+      {
+        "from": "jerk",
+        "to": "jolt",
+        "par": 6
+      },
+      {
+        "from": "tame",
+        "to": "wild",
+        "par": 5
+      },
+      {
+        "from": "bray",
+        "to": "mash",
+        "par": 6
+      },
+      {
+        "from": "jest",
+        "to": "joke",
+        "par": 5
+      },
+      {
+        "from": "foot",
+        "to": "yard",
+        "par": 5
+      },
+      {
+        "from": "jammed",
+        "to": "packed",
+        "par": 5
+      },
+      {
+        "from": "lean",
+        "to": "slim",
+        "par": 5
+      }
+    ],
+    "extreme": [
+      {
+        "from": "harsh",
+        "to": "rough",
+        "par": 8
+      },
+      {
+        "from": "pile",
+        "to": "slew",
+        "par": 8
+      },
+      {
+        "from": "body",
+        "to": "neck",
+        "par": 7
+      },
+      {
+        "from": "skimp",
+        "to": "stint",
+        "par": 7
+      },
+      {
+        "from": "wind",
+        "to": "wrap",
+        "par": 8
+      },
+      {
+        "from": "flip",
+        "to": "leaf",
+        "par": 7
+      },
+      {
+        "from": "trash",
+        "to": "tripe",
+        "par": 7
+      },
+      {
+        "from": "beach",
+        "to": "shore",
+        "par": 8
+      },
+      {
+        "from": "poke",
+        "to": "stab",
+        "par": 8
+      },
+      {
+        "from": "dumb",
+        "to": "slow",
+        "par": 7
+      }
+    ]
+  },
+  "fetchedAt": "2026-12-25T15:43:03.592Z"
+}
