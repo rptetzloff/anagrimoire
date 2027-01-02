@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-02",
+  "byDifficulty": {
+    "easy": {
+      "sides": [
+        "osr",
+        "aig",
+        "den",
+        "hwu"
+      ],
+      "par": 2
+    },
+    "hard": {
+      "sides": [
+        "uih",
+        "aeo",
+        "srp",
+        "kmg"
+      ],
+      "par": 2
+    },
+    "extreme": {
+      "sides": [
+        "adt",
+        "ihe",
+        "ylg",
+        "con"
+      ],
+      "par": 2
+    }
+  },
+  "fetchedAt": "2027-01-02T15:18:19.095Z"
+}

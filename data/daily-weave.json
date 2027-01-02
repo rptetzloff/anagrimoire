@@ -1,0 +1,54 @@
+{
+  "date": "2027-01-02",
+  "byDifficulty": {
+    "easy": {
+      "clue": "Cold-blooded companions",
+      "cols": 6,
+      "board": [
+        "ldrttu",
+        "iaropr",
+        "zietty",
+        "esollt",
+        "skiihe",
+        "cptnso",
+        "ehelkn",
+        "rameon"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoicmVwdGlsZXMiLCJwYXRoIjpbNDIsMzYsMzEsMzIsMjcsMjIsMjksMzRdfSwid29yZHMiOlt7InciOiJsaXphcmQiLCJwYXRoIjpbMCw2LDEyLDcsMiwxXX0seyJ3IjoidG9ydG9pc2UiLCJwYXRoIjpbMyw5LDgsMTUsMjAsMTMsMTksMThdfSx7InciOiJ0dXJ0bGUiLCJwYXRoIjpbNCw1LDExLDE2LDIxLDE0XX0seyJ3IjoicHl0aG9uIiwicGF0aCI6WzEwLDE3LDIzLDI4LDM1LDQxXX0seyJ3Ijoic2tpbmsiLCJwYXRoIjpbMjQsMjUsMjYsMzMsNDBdfSx7InciOiJjaGFtZWxlb24iLCJwYXRoIjpbMzAsMzcsNDMsNDQsMzgsMzksNDUsNDYsNDddfV19"
+    },
+    "hard": {
+      "clue": "Slice of the action",
+      "cols": 7,
+      "board": [
+        "chsesto",
+        "peeglam",
+        "iniaaat",
+        "epmrlco",
+        "papzeid",
+        "cizleoa",
+        "rbairiu",
+        "ussslgg",
+        "stauahe"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoicGl6emVyaWEiLCJwYXRoIjpbMjgsMzYsMzcsMzEsMzksNDYsNDcsNDFdfSwid29yZHMiOlt7InciOiJjaGVlc2UiLCJwYXRoIjpbMCwxLDksMywyLDhdfSx7InciOiJzYWxhbWkiLCJwYXRoIjpbNCwxMiwxMSwxNywyMywxNl19LHsidyI6InRvbWF0byIsInBhdGgiOls1LDYsMTMsMTksMjAsMjddfSx7InciOiJwaW5lYXBwbGUiLCJwYXRoIjpbNywxNCwxNSwyMSwyOSwyMiwzMCwzOCwzMl19LHsidyI6ImdhcmxpYyIsInBhdGgiOlsxMCwxOCwyNCwyNSwzMywyNl19LHsidyI6ImRvdWdoIiwicGF0aCI6WzM0LDQwLDQ4LDU1LDYxXX0seyJ3IjoiY3J1c3QiLCJwYXRoIjpbMzUsNDIsNDksNTYsNTddfSx7InciOiJiYXNpbCIsInBhdGgiOls0Myw0NCw1MSw0NSw1M119LHsidyI6InNhdXNhZ2UiLCJwYXRoIjpbNTAsNTgsNTksNTIsNjAsNTQsNjJdfV19"
+    },
+    "extreme": {
+      "clue": "Family fun after dinner",
+      "cols": 8,
+      "board": [
+        "carcsdic",
+        "btrdhare",
+        "imisedap",
+        "aneviahu",
+        "gdgnigzt",
+        "joocerez",
+        "amdhistl",
+        "clidsokc",
+        "eknsrenh",
+        "sseoekce"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZ2FtZW5pZ2h0IiwicGF0aCI6WzMyLDI0LDE3LDI2LDM1LDI4LDM3LDMwLDM5XX0sIndvcmRzIjpbeyJ3IjoiY2FyZHMiLCJwYXRoIjpbMCwxLDIsMTEsNF19LHsidyI6ImNoYXJhZGVzIiwicGF0aCI6WzMsMTIsMTMsMTQsMjIsMjEsMjAsMTldfSx7InciOiJkaWNlIiwicGF0aCI6WzUsNiw3LDE1XX0seyJ3IjoiYmluZ28iLCJwYXRoIjpbOCwxNiwyNSwzNCw0MV19LHsidyI6InRyaXZpYSIsInBhdGgiOls5LDEwLDE4LDI3LDM2LDI5XX0seyJ3IjoicHV6emxlIiwicGF0aCI6WzIzLDMxLDM4LDQ3LDU1LDQ2XX0seyJ3IjoiZG9taW5vZXMiLCJwYXRoIjpbMzMsNDIsNDksNTgsNjYsNzUsNzQsNzNdfSx7InciOiJqYWNrcyIsInBhdGgiOls0MCw0OCw1Niw2NSw3Ml19LHsidyI6ImNoZXNzIiwicGF0aCI6WzQzLDUxLDQ0LDUzLDYwXX0seyJ3IjoicmlkZGxlIiwicGF0aCI6WzQ1LDUyLDU5LDUwLDU3LDY0XX0seyJ3IjoidG9rZW4iLCJwYXRoIjpbNTQsNjEsNjIsNjksNzBdfSx7InciOiJjaGVja2VycyIsInBhdGgiOls2Myw3MSw3OSw3OCw3Nyw3Niw2OCw2N119XX0="
+    }
+  },
+  "fetchedAt": "2027-01-02T15:18:19.095Z"
+}

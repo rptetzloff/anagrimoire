@@ -1,0 +1,84 @@
+{
+  "date": "2027-01-02",
+  "byDifficulty": {
+    "easy": {
+      "prompts": [
+        {
+          "x": "work",
+          "y": "last"
+        },
+        {
+          "x": "play",
+          "y": "knife"
+        },
+        {
+          "x": "head",
+          "y": "fill"
+        },
+        {
+          "x": "paper",
+          "y": "track"
+        },
+        {
+          "x": "dictator",
+          "y": "wreck"
+        }
+      ],
+      "answers": "WyJvdXQiLCJwZW4iLCJsYW5kIiwiYmFjayIsInNoaXAiXQ==",
+      "hints": 3
+    },
+    "hard": {
+      "prompts": [
+        {
+          "x": "stop",
+          "y": "cast"
+        },
+        {
+          "x": "power",
+          "y": "keeper"
+        },
+        {
+          "x": "grape",
+          "y": "yard"
+        },
+        {
+          "x": "dumb",
+          "y": "hop"
+        },
+        {
+          "x": "patch",
+          "y": "shop"
+        }
+      ],
+      "answers": "WyJvdmVyIiwiaG91c2UiLCJ2aW5lIiwiYmVsbCIsIndvcmsiXQ==",
+      "hints": 1
+    },
+    "extreme": {
+      "prompts": [
+        {
+          "x": "camera",
+          "y": "power"
+        },
+        {
+          "x": "back",
+          "y": "rail"
+        },
+        {
+          "x": "post",
+          "y": "piece"
+        },
+        {
+          "x": "whet",
+          "y": "ring"
+        },
+        {
+          "x": "skin",
+          "y": "land"
+        }
+      ],
+      "answers": "WyJtYW4iLCJoYW5kIiwibWFzdGVyIiwiaGVyIiwiaGVhZCJd",
+      "hints": 0
+    }
+  },
+  "fetchedAt": "2027-01-02T15:18:19.095Z"
+}

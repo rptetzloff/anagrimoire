@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-02",
+  "byDifficulty": {
+    "easy": {
+      "sides": [
+        "coh",
+        "ear",
+        "slp",
+        "imn"
+      ],
+      "par": 2
+    },
+    "hard": {
+      "sides": [
+        "nls",
+        "eyk",
+        "upd",
+        "rtc"
+      ],
+      "par": 2
+    },
+    "extreme": {
+      "sides": [
+        "stn",
+        "mcr",
+        "oed",
+        "hai"
+      ],
+      "par": 2
+    }
+  },
+  "fetchedAt": "2027-01-02T15:18:32.214Z"
+}

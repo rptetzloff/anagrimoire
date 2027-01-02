@@ -1,0 +1,84 @@
+{
+  "date": "2027-01-02",
+  "byDifficulty": {
+    "easy": {
+      "prompts": [
+        {
+          "x": "shut",
+          "y": "brow"
+        },
+        {
+          "x": "command",
+          "y": "acid"
+        },
+        {
+          "x": "dust",
+          "y": "handler"
+        },
+        {
+          "x": "foot",
+          "y": "side"
+        },
+        {
+          "x": "play",
+          "y": "track"
+        }
+      ],
+      "answers": "WyJleWUiLCJhbnQiLCJwYW4iLCJoaWxsIiwiYmFjayJd",
+      "hints": 3
+    },
+    "hard": {
+      "prompts": [
+        {
+          "x": "print",
+          "y": "source"
+        },
+        {
+          "x": "water",
+          "y": "ward"
+        },
+        {
+          "x": "needle",
+          "y": "sheet"
+        },
+        {
+          "x": "rub",
+          "y": "stream"
+        },
+        {
+          "x": "business",
+          "y": "slaughter"
+        }
+      ],
+      "answers": "WyJvdXQiLCJ3YXkiLCJ3b3JrIiwiZG93biIsIm1hbiJd",
+      "hints": 1
+    },
+    "extreme": {
+      "prompts": [
+        {
+          "x": "trouble",
+          "y": "thing"
+        },
+        {
+          "x": "may",
+          "y": "line"
+        },
+        {
+          "x": "lace",
+          "y": "ale"
+        },
+        {
+          "x": "hub",
+          "y": "size"
+        },
+        {
+          "x": "book",
+          "y": "anger"
+        }
+      ],
+      "answers": "WyJzb21lIiwiaGVtIiwicmF0aW9uIiwiY2FwIiwiZW5kIl0=",
+      "hints": 0
+    }
+  },
+  "fetchedAt": "2027-01-02T15:18:32.214Z"
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-02",
+  "byDifficulty": {
+    "easy": {
+      "from": "last",
+      "to": "live",
+      "par": 4
+    },
+    "hard": {
+      "from": "kind",
+      "to": "soft",
+      "par": 6
+    },
+    "extreme": {
+      "from": "black",
+      "to": "white",
+      "par": 8
+    }
+  },
+  "fetchedAt": "2027-01-02T15:18:19.095Z"
+}

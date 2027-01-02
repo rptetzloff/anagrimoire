@@ -1,0 +1,162 @@
+{
+  "date": "2027-01-02",
+  "byDifficulty": {
+    "easy": [
+      {
+        "from": "dull",
+        "to": "mute",
+        "par": 3
+      },
+      {
+        "from": "good",
+        "to": "well",
+        "par": 4
+      },
+      {
+        "from": "hook",
+        "to": "soak",
+        "par": 3
+      },
+      {
+        "from": "bettor",
+        "to": "punter",
+        "par": 4
+      },
+      {
+        "from": "cant",
+        "to": "tilt",
+        "par": 4
+      },
+      {
+        "from": "doting",
+        "to": "loving",
+        "par": 3
+      },
+      {
+        "from": "cub",
+        "to": "lad",
+        "par": 3
+      },
+      {
+        "from": "cram",
+        "to": "drum",
+        "par": 4
+      },
+      {
+        "from": "late",
+        "to": "past",
+        "par": 4
+      },
+      {
+        "from": "boom",
+        "to": "roar",
+        "par": 3
+      }
+    ],
+    "hard": [
+      {
+        "from": "game",
+        "to": "punt",
+        "par": 5
+      },
+      {
+        "from": "boom",
+        "to": "nail",
+        "par": 6
+      },
+      {
+        "from": "hard",
+        "to": "soft",
+        "par": 5
+      },
+      {
+        "from": "ride",
+        "to": "walk",
+        "par": 5
+      },
+      {
+        "from": "duet",
+        "to": "span",
+        "par": 6
+      },
+      {
+        "from": "room",
+        "to": "wall",
+        "par": 6
+      },
+      {
+        "from": "bully",
+        "to": "dandy",
+        "par": 6
+      },
+      {
+        "from": "bird",
+        "to": "doll",
+        "par": 6
+      },
+      {
+        "from": "hide",
+        "to": "pelt",
+        "par": 6
+      },
+      {
+        "from": "lock",
+        "to": "mesh",
+        "par": 5
+      }
+    ],
+    "extreme": [
+      {
+        "from": "joined",
+        "to": "linked",
+        "par": 7
+      },
+      {
+        "from": "slide",
+        "to": "swoop",
+        "par": 8
+      },
+      {
+        "from": "crown",
+        "to": "tooth",
+        "par": 7
+      },
+      {
+        "from": "crib",
+        "to": "trot",
+        "par": 7
+      },
+      {
+        "from": "rapid",
+        "to": "river",
+        "par": 7
+      },
+      {
+        "from": "rafts",
+        "to": "slews",
+        "par": 7
+      },
+      {
+        "from": "lazy",
+        "to": "slow",
+        "par": 8
+      },
+      {
+        "from": "perch",
+        "to": "roost",
+        "par": 8
+      },
+      {
+        "from": "boiled",
+        "to": "stewed",
+        "par": 8
+      },
+      {
+        "from": "bland",
+        "to": "suave",
+        "par": 7
+      }
+    ]
+  },
+  "fetchedAt": "2027-01-02T15:19:29.207Z"
+}
